@@ -67,11 +67,10 @@ We want to express our gratitude to all the developers, contributors, and resear
 
 ## References
 
-- List any academic papers, articles, or resources that have influenced the project's design and goals.
-* [Diniz, L.; Knop, I. O. Geração procedural de conteúdo através de uma abordagem híbrida entre automatos celulares e heurísticas. SBGAMES. 2020.](https://www.sbgames.org/proceedings2020/WorkshopG2/209761.pdf)
-* [Santana, G.; Knop, I. O. Avaliação do Fluxo da Experiência do Jogador na Geração Procedural por Autômatos Celulares. Monografia. 2021. ](http://monografias.ice.ufjf.br/tcc-web/downloadPdf?id=559)
-* [Villa Verde, R. C.; Knop, I. O. Avaliação da geração de conteúdo por Wave Function Collapse na experiência do jogador. 2021. ](http://monografias.ice.ufjf.br/tcc-web/downloadPdf?id=572)
-* [Dima , C. V. R.; Knop, I. O. Modelagem da Progressão de Dificuldade em Jogos para Mapas Gerados Proceduralmente. 2023. ](http://monografias.ice.ufjf.br/tcc-web/downloadPdf?id=713)
+- [Diniz, L.; Knop, I. O. Geração procedural de conteúdo através de uma abordagem híbrida entre automatos celulares e heurísticas. SBGAMES. 2020.](https://www.sbgames.org/proceedings2020/WorkshopG2/209761.pdf)
+- [Santana, G.; Knop, I. O. Avaliação do Fluxo da Experiência do Jogador na Geração Procedural por Autômatos Celulares. Monografia. 2021. ](http://monografias.ice.ufjf.br/tcc-web/downloadPdf?id=559)
+- [Villa Verde, R. C.; Knop, I. O. Avaliação da geração de conteúdo por Wave Function Collapse na experiência do jogador. 2021. ](http://monografias.ice.ufjf.br/tcc-web/downloadPdf?id=572)
+- [Dima , C. V. R.; Knop, I. O. Modelagem da Progressão de Dificuldade em Jogos para Mapas Gerados Proceduralmente. 2023. ](http://monografias.ice.ufjf.br/tcc-web/downloadPdf?id=713)
 ---
 
 Thank you for visiting the PCGLab Wiki page! We hope you enjoy playing the game and find the project insightful for your research and development endeavors. If you have any questions or suggestions, please feel free to join our community and get involved!
